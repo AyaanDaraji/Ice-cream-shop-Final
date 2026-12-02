@@ -22,3 +22,6 @@ gcc main.c -o icecream
 - Windows: `.\icecream.exe`
 
 `inventory.txt` and `orders.txt` are created automatically.
+
+Video link:
+https://mediaspace.minnstate.edu/media/Kaltura+Capture+recording+-+December+2nd+2026%2C+8%3A01%3A23+am/1_q8mnjp9z
