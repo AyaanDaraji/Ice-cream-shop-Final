@@ -23,5 +23,5 @@ gcc main.c -o icecream
 
 `inventory.txt` and `orders.txt` are created automatically.
 
-Ayaan's Video link:
-https://mediaspace.minnstate.edu/media/Kaltura+Capture+recording+-+December+2nd+2026%2C+8%3A01%3A23+am/1_q8mnjp9z
+Ayaan's Video link (Extra credit) :
+https://mediaspace.minnstate.edu/media/Kaltura%20Capture%20recording%20-%20December%203rd%202026%2C%208%3A25%3A05%20pm/1_p3ygllxg
